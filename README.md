@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Feisal Abdirahman 👋
 
-<!--
-**abdifei57/abdifei57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity student at Asia Pacific University (APU), Malaysia  
+🛡️ Fortinet Certified Fundamentals in Cybersecurity  
+🌐 Interested in Cybersecurity, Network Security & Ethical Hacking  
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Cybersecurity undergraduate developing practical skills in cybersecurity, networking, Linux system administration, and software development.
+
+I enjoy learning through hands-on projects, Capture the Flag challenges, and technical coursework.
+
+## Technical Skills
+
+- 🛡️ Cybersecurity & CTF
+- 🌐 Networking & DNS
+- 🐧 Linux / Rocky Linux / Ubuntu
+- 💻 Python & Java
+- 🔧 System Administration
+- 🧩 Object-Oriented Programming
+- 📊 Systems Analysis & Design
+
+## Certification
+
+- Fortinet Certified Fundamentals in Cybersecurity
+
+## Current Focus
+
+- 🔐 Building practical cybersecurity skills
+- 🌐 Developing networking and Linux experience
+- 🧪 Working on cybersecurity and programming projects
+- 📚 Preparing for future cybersecurity opportunities
+
+## Connect With Me
+
+🔗 [LinkedIn](https://www.linkedin.com/in/fei-abdi-801864356/)
