@@ -1,36 +1,45 @@
 # Hi, I'm Feisal Abdirahman 👋
 
-🎓 Cybersecurity student at Asia Pacific University (APU), Malaysia  
-🛡️ Fortinet Certified Fundamentals in Cybersecurity  
-🌐 Interested in Cybersecurity, Network Security & Ethical Hacking  
+### Cybersecurity Undergraduate | Networking | Systems Administration | Software Development
 
-## About Me
+I'm pursuing a Bachelor of Cybersecurity at Asia Pacific University (APU), Malaysia.
 
-I'm a Cybersecurity undergraduate developing practical skills in cybersecurity, networking, Linux system administration, and software development.
+I'm developing practical experience through university projects, cybersecurity challenges, networking labs and software development.
 
-I enjoy learning through hands-on projects, Capture the Flag challenges, and technical coursework.
+I'm currently seeking an industrial attachment opportunity in Kenya for January–April 2027.
 
-## Technical Skills
+## 🛡️ Technical Skills
 
-- 🛡️ Cybersecurity & CTF
-- 🌐 Networking & DNS
-- 🐧 Linux / Rocky Linux / Ubuntu
-- 💻 Python & Java
-- 🔧 System Administration
-- 🧩 Object-Oriented Programming
-- 📊 Systems Analysis & Design
+**Programming:** C, C++, C#, Python, Java, JavaScript, SQL
 
-## Certification
+**Web Development:** HTML5, CSS, ASP.NET Razor Pages
 
-- Fortinet Certified Fundamentals in Cybersecurity
+**Cybersecurity:** Security Fundamentals, Web Investigation, CTF Challenges
 
-## Current Focus
+**Networking:** TCP/IP, DNS, BIND, DHCP, VLANs, ACLs, Cisco Packet Tracer
 
-- 🔐 Building practical cybersecurity skills
-- 🌐 Developing networking and Linux experience
-- 🧪 Working on cybersecurity and programming projects
-- 📚 Preparing for future cybersecurity opportunities
+**Systems Administration:** Linux, Rocky Linux, Ubuntu, Apache, Postfix, Dovecot, SSL/TLS
 
-## Connect With Me
+**Tools:** Git, GitHub, VirtualBox
 
-🔗 [LinkedIn](https://www.linkedin.com/in/fei-abdi-801864356/)
+## 🚀 Featured Projects
+
+- **Secure Systems Implementation:** Network segmentation, VLANs, port security and ACL configuration using Cisco Packet Tracer.
+- **Data Structures & Algorithms:** C++ implementation of Stack and Circular Queue in a parcel management system.
+- **Linux Server Administration:** Linux server configuration, DNS, email services and web hosting.
+- **Web Applications Development:** C#, ASP.NET Razor Pages, HTML and CSS.
+- **Java OODJ:** Object-oriented programming and GUI development.
+- **Cybersecurity CTF:** Web investigation and challenge analysis.
+
+## 🎓 Certification
+
+- Fortinet Certified Fundamentals in Cybersecurity — November 2025.
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/fei-abdi-801864356/
+- GitHub: https://github.com/abdifei57
+
+---
+
+*Always learning, building and improving my technical skills.*
